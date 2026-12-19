@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+*.secret
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+credentials/
+
+# Logs y datos locales
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Capturas, video y medios sensibles/no autorizados
+media/*.mp4
+media/*.mkv
+media/*.avi
+media/*.mov
+media/*.jpg
+media/*.jpeg
+media/*.png
+media/*.bmp
+media/*.webm
+captures/
+recordings/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build / temporales
+build/
+dist/
+*.tmp
+*.swp
+*.swo
+*.bak
+*.orig
+~$*
